@@ -1,0 +1,25 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secretos y credenciales locales
+.env
+.env.*
+!.env.example
+ACCESO_ADMIN_INICIAL.txt
+
+# Datos locales: SQLite, CV y archivos subidos
+data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
